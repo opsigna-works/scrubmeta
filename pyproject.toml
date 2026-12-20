@@ -1,0 +1,16 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "scrubmeta"
+version = "0.1.0"
+description = "Remove metadata from PDF, Office, image, audio and video files, in place and without re-encoding."
+readme = "README.md"
+license = "MIT"
+requires-python = ">=3.10"
+dependencies = ["pikepdf>=8"]
+keywords = ["metadata", "privacy", "exif", "pdf", "office", "pre-commit"]
+
+[project.scripts]
+scrubmeta = "scrubmeta.cli:main"
